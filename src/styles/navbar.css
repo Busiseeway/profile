@@ -1,0 +1,50 @@
+nav {
+    width: min(1100px, 90%);
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 1.5rem 0;
+}
+
+.logo {
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+
+    font-size: 1.4rem;
+
+    text-decoration: none;
+
+    color: var(--text);
+}
+
+nav ul {
+    display: flex;
+    gap: 2rem;
+
+    list-style: none;
+}
+
+nav a {
+    color: var(--text-light);
+
+    text-decoration: none;
+
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--primary);
+}
+
+#theme-toggle {
+    background: none;
+
+    border: none;
+
+    cursor: pointer;
+
+    font-size: 1.3rem;
+}
